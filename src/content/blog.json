@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "getting-started-with-ai-in-2026",
+    "title": "Getting Started with AI in 2026: A Beginner's Roadmap",
+    "excerpt": "Steven Lelham walks through the essential skills, tools, and mindset shifts every newcomer needs before diving into machine learning.",
+    "author": "Steven Lelham",
+    "date": "2026-05-15",
+    "readTime": "8 min",
+    "tags": ["Beginner", "Career", "Roadmap"]
+  },
+  {
+    "slug": "prompt-engineering-patterns-that-work",
+    "title": "5 Prompt Engineering Patterns That Actually Work",
+    "excerpt": "From role prompts to structured JSON outputs—practical patterns you can apply today with any major LLM.",
+    "author": "Steven Lelham",
+    "date": "2026-04-28",
+    "readTime": "6 min",
+    "tags": ["Prompt Engineering", "LLM"]
+  },
+  {
+    "slug": "understanding-transformers-simply",
+    "title": "Understanding Transformers Without the Math PhD",
+    "excerpt": "Attention, tokens, and embeddings explained in plain language—with analogies that finally click.",
+    "author": "Steven Lelham",
+    "date": "2026-04-10",
+    "readTime": "10 min",
+    "tags": ["Deep Learning", "NLP"]
+  },
+  {
+    "slug": "responsible-ai-checklist",
+    "title": "A Responsible AI Checklist for Builders",
+    "excerpt": "Before you ship: bias testing, transparency, human oversight, and documentation essentials.",
+    "author": "Steven Lelham",
+    "date": "2026-03-22",
+    "readTime": "7 min",
+    "tags": ["Ethics", "Production"]
+  }
+]

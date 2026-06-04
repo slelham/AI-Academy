@@ -1,0 +1,120 @@
+{
+  "courseId": "prompt-eng",
+  "modules": [
+    {
+      "title": "Foundations",
+      "lessons": [
+        {
+          "id": "pe-1",
+          "slug": "what-is-prompt-engineering",
+          "title": "What is Prompt Engineering?",
+          "module": "Foundations",
+          "order": 1,
+          "duration": "12 min",
+          "contentFile": "what-is-prompt-engineering.md",
+          "demo": null,
+          "quiz": {
+            "question": "What is the primary goal of prompt engineering?",
+            "options": [
+              { "id": "a", "text": "To train new neural network weights from scratch" },
+              { "id": "b", "text": "To guide a pre-trained model toward useful, accurate outputs", "correct": true },
+              { "id": "c", "text": "To replace all human decision-making permanently" },
+              { "id": "d", "text": "To increase GPU clock speeds" }
+            ],
+            "explanation": "Prompt engineering shapes how you communicate with a model that's already trained—you don't retrain weights, you craft instructions."
+          }
+        },
+        {
+          "id": "pe-2",
+          "slug": "anatomy-of-a-prompt",
+          "title": "Anatomy of a Great Prompt",
+          "module": "Foundations",
+          "order": 2,
+          "duration": "15 min",
+          "contentFile": "anatomy-of-a-prompt.md",
+          "demo": null,
+          "quiz": {
+            "question": "Which element is LEAST likely to improve prompt quality?",
+            "options": [
+              { "id": "a", "text": "Clear role and context for the model" },
+              { "id": "b", "text": "Specific output format instructions" },
+              { "id": "c", "text": "Using only single-word commands with no examples", "correct": true },
+              { "id": "d", "text": "Constraints on length or tone" }
+            ],
+            "explanation": "Vague, minimal prompts leave too much ambiguity. Role, format, and constraints give the model a reliable target."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Practice",
+      "lessons": [
+        {
+          "id": "pe-3",
+          "slug": "few-shot-and-chain-of-thought",
+          "title": "Few-Shot & Chain-of-Thought",
+          "module": "Practice",
+          "order": 3,
+          "duration": "18 min",
+          "contentFile": "few-shot-and-chain-of-thought.md",
+          "demo": "chat",
+          "quiz": {
+            "question": "Chain-of-thought prompting helps models by:",
+            "options": [
+              { "id": "a", "text": "Skipping reasoning to save tokens" },
+              { "id": "b", "text": "Encouraging step-by-step reasoning before the final answer", "correct": true },
+              { "id": "c", "text": "Disabling all safety filters" },
+              { "id": "d", "text": "Only working on image models" }
+            ],
+            "explanation": "Breaking problems into visible steps often improves accuracy on math, logic, and multi-step tasks."
+          }
+        },
+        {
+          "id": "pe-4",
+          "slug": "image-prompts",
+          "title": "Crafting Image Generation Prompts",
+          "module": "Practice",
+          "order": 4,
+          "duration": "14 min",
+          "contentFile": "image-prompts.md",
+          "demo": "image-prompt",
+          "quiz": {
+            "question": "A strong image prompt typically includes:",
+            "options": [
+              { "id": "a", "text": "Subject, style, lighting, and composition details", "correct": true },
+              { "id": "b", "text": "Only a single random word" },
+              { "id": "c", "text": "Your social security number" },
+              { "id": "d", "text": "Binary executable code" }
+            ],
+            "explanation": "Descriptive prompts covering subject, medium, lighting, and mood give generators much more to work with."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Capstone",
+      "lessons": [
+        {
+          "id": "pe-5",
+          "slug": "prompt-workflow-lab",
+          "title": "Prompt Workflow Lab",
+          "module": "Capstone",
+          "order": 5,
+          "duration": "20 min",
+          "contentFile": "prompt-workflow-lab.md",
+          "demo": "chat",
+          "quiz": {
+            "question": "When iterating prompts in production, you should:",
+            "options": [
+              { "id": "a", "text": "Never document what changed" },
+              { "id": "b", "text": "Test variations, measure outcomes, and version your prompts", "correct": true },
+              { "id": "c", "text": "Always use the longest possible prompt" },
+              { "id": "d", "text": "Avoid any evaluation metrics" }
+            ],
+            "explanation": "Treat prompts like code: version, test, and measure so improvements are reproducible."
+          }
+        }
+      ]
+    }
+  ]
+}

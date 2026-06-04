@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ai-glossary",
+    "title": "AI Glossary (PDF)",
+    "description": "100+ essential terms from activation functions to zero-shot learning—perfect for quick reference.",
+    "type": "glossary",
+    "downloadLabel": "Download Glossary"
+  },
+  {
+    "id": "prompt-cheat-sheet",
+    "title": "Prompt Engineering Cheat Sheet",
+    "description": "One-page reference for roles, formats, few-shot templates, and chain-of-thought patterns.",
+    "type": "cheat-sheet",
+    "downloadLabel": "Download Cheat Sheet"
+  },
+  {
+    "id": "ml-algorithms-map",
+    "title": "ML Algorithms Decision Map",
+    "description": "Visual flowchart: which algorithm to try based on your data type and problem.",
+    "type": "guide",
+    "downloadLabel": "Download Map"
+  },
+  {
+    "id": "project-template",
+    "title": "AI Project Planning Template",
+    "description": "Notion-ready template for scoping datasets, metrics, ethics review, and deployment.",
+    "type": "template",
+    "downloadLabel": "Download Template"
+  },
+  {
+    "id": "tensor-basics",
+    "title": "Tensor & Shape Quick Reference",
+    "description": "Shapes, broadcasting, and common tensor operations explained for beginners.",
+    "type": "cheat-sheet",
+    "downloadLabel": "Download Reference"
+  }
+]

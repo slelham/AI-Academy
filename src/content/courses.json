@@ -1,0 +1,98 @@
+[
+  {
+    "id": "intro-ai",
+    "slug": "introduction-to-ai",
+    "title": "Introduction to AI",
+    "description": "Discover what artificial intelligence is, how it works, and where it's shaping our world—with zero prior experience required.",
+    "level": "Beginner",
+    "topic": "Fundamentals",
+    "duration": "4 hours",
+    "lessonsCount": 8,
+    "featured": true,
+    "imageGradient": "from-violet-600 to-indigo-500"
+  },
+  {
+    "id": "ml-basics",
+    "slug": "machine-learning-basics",
+    "title": "Machine Learning Basics",
+    "description": "Learn supervised vs unsupervised learning, training data, and how models improve over time through hands-on intuition.",
+    "level": "Beginner",
+    "topic": "Machine Learning",
+    "duration": "6 hours",
+    "lessonsCount": 10,
+    "featured": true,
+    "imageGradient": "from-cyan-500 to-blue-600"
+  },
+  {
+    "id": "prompt-eng",
+    "slug": "introduction-to-prompt-engineering",
+    "title": "Introduction to Prompt Engineering",
+    "description": "Master the art of communicating with large language models—clear prompts, few-shot examples, and chain-of-thought techniques.",
+    "level": "Beginner",
+    "topic": "Prompt Engineering",
+    "duration": "3 hours",
+    "lessonsCount": 6,
+    "featured": true,
+    "imageGradient": "from-fuchsia-500 to-purple-600"
+  },
+  {
+    "id": "gen-ai",
+    "slug": "generative-ai",
+    "title": "Generative AI",
+    "description": "Explore text, image, and audio generation—how diffusion models and transformers create new content from prompts.",
+    "level": "Intermediate",
+    "topic": "Generative AI",
+    "duration": "5 hours",
+    "lessonsCount": 9,
+    "featured": true,
+    "imageGradient": "from-amber-500 to-orange-600"
+  },
+  {
+    "id": "ethics-ai",
+    "slug": "ethics-in-ai",
+    "title": "Ethics in AI",
+    "description": "Understand bias, fairness, transparency, and responsible AI deployment in real-world systems.",
+    "level": "Intermediate",
+    "topic": "Ethics",
+    "duration": "3 hours",
+    "lessonsCount": 7,
+    "featured": false,
+    "imageGradient": "from-emerald-500 to-teal-600"
+  },
+  {
+    "id": "computer-vision",
+    "slug": "computer-vision",
+    "title": "Computer Vision",
+    "description": "From pixels to predictions—classification, object detection, and how neural networks see images.",
+    "level": "Intermediate",
+    "topic": "Computer Vision",
+    "duration": "5 hours",
+    "lessonsCount": 8,
+    "featured": false,
+    "imageGradient": "from-rose-500 to-pink-600"
+  },
+  {
+    "id": "nlp-intro",
+    "slug": "natural-language-processing",
+    "title": "Natural Language Processing",
+    "description": "Tokenization, embeddings, and transformers—how machines understand and generate human language.",
+    "level": "Intermediate",
+    "topic": "NLP",
+    "duration": "6 hours",
+    "lessonsCount": 10,
+    "featured": false,
+    "imageGradient": "from-sky-500 to-indigo-600"
+  },
+  {
+    "id": "ai-agents",
+    "slug": "building-ai-agents",
+    "title": "Building AI Agents",
+    "description": "Design autonomous agents with tools, memory, and planning—practical patterns for production workflows.",
+    "level": "Intermediate",
+    "topic": "Generative AI",
+    "duration": "4 hours",
+    "lessonsCount": 7,
+    "featured": false,
+    "imageGradient": "from-lime-500 to-green-600"
+  }
+]
