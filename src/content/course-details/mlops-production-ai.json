@@ -1,0 +1,142 @@
+{
+  "courseId": "mlops-production-ai",
+  "modules": [
+    {
+      "title": "Production",
+      "lessons": [
+        {
+          "id": "mlops-production-ai-model-versioning",
+          "slug": "model-versioning",
+          "title": "Model Versioning",
+          "module": "Production",
+          "order": 1,
+          "duration": "15 min",
+          "contentFile": "model-versioning.md",
+          "demo": null,
+          "quiz": {
+            "question": "Model versioning should capture:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Data, code, config, and metrics together",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only the logo"
+              },
+              {
+                "id": "c",
+                "text": "Random seeds never"
+              },
+              {
+                "id": "d",
+                "text": "Nothing"
+              }
+            ],
+            "explanation": "Bundled metadata enables reproducibility."
+          }
+        },
+        {
+          "id": "mlops-production-ai-monitoring-and-alerts",
+          "slug": "monitoring-and-alerts",
+          "title": "Monitoring & Alerts",
+          "module": "Production",
+          "order": 2,
+          "duration": "16 min",
+          "contentFile": "monitoring-and-alerts.md",
+          "demo": null,
+          "quiz": {
+            "question": "Data drift means:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Production inputs diverging from training distribution",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Faster Wi-Fi"
+              },
+              {
+                "id": "c",
+                "text": "Lower learning rate"
+              },
+              {
+                "id": "d",
+                "text": "More GPUs"
+              }
+            ],
+            "explanation": "Drift degrades models silently—monitor input statistics."
+          }
+        },
+        {
+          "id": "mlops-production-ai-cicd-for-ml",
+          "slug": "cicd-for-ml",
+          "title": "CI/CD for ML",
+          "module": "Production",
+          "order": 3,
+          "duration": "14 min",
+          "contentFile": "cicd-for-ml.md",
+          "demo": null,
+          "quiz": {
+            "question": "ML CI pipelines should include:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Data validation and metric gates",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Skip all tests for speed"
+              },
+              {
+                "id": "c",
+                "text": "Only CSS lint"
+              },
+              {
+                "id": "d",
+                "text": "Manual-only deploys always"
+              }
+            ],
+            "explanation": "Gates catch regressions before production."
+          }
+        },
+        {
+          "id": "mlops-production-ai-mlops-capstone",
+          "slug": "mlops-capstone",
+          "title": "Capstone: Incident Runbook",
+          "module": "Production",
+          "order": 4,
+          "duration": "15 min",
+          "contentFile": "mlops-capstone.md",
+          "demo": null,
+          "quiz": {
+            "question": "After a model incident you should:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Rollback, communicate, and run a postmortem",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Hide metrics"
+              },
+              {
+                "id": "c",
+                "text": "Never document"
+              },
+              {
+                "id": "d",
+                "text": "Blame users"
+              }
+            ],
+            "explanation": "Structured response restores trust and prevents repeats."
+          }
+        }
+      ]
+    }
+  ]
+}

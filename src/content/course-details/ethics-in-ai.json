@@ -1,0 +1,142 @@
+{
+  "courseId": "ethics-in-ai",
+  "modules": [
+    {
+      "title": "Principles",
+      "lessons": [
+        {
+          "id": "ethics-in-ai-bias-and-fairness",
+          "slug": "bias-and-fairness",
+          "title": "Bias & Fairness",
+          "module": "Principles",
+          "order": 1,
+          "duration": "15 min",
+          "contentFile": "bias-and-fairness.md",
+          "demo": null,
+          "quiz": {
+            "question": "Algorithmic bias often originates from:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Skewed or unrepresentative training data",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Using open-source editors"
+              },
+              {
+                "id": "c",
+                "text": "Faster CPUs"
+              },
+              {
+                "id": "d",
+                "text": "Dark mode UI"
+              }
+            ],
+            "explanation": "Data and problem framing drive most fairness issues."
+          }
+        },
+        {
+          "id": "ethics-in-ai-transparency-and-explainability",
+          "slug": "transparency-and-explainability",
+          "title": "Transparency & Explainability",
+          "module": "Principles",
+          "order": 2,
+          "duration": "14 min",
+          "contentFile": "transparency-and-explainability.md",
+          "demo": null,
+          "quiz": {
+            "question": "A model card should document:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Intended use, limitations, and evaluation results",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only marketing slogans"
+              },
+              {
+                "id": "c",
+                "text": "Secret training data sources"
+              },
+              {
+                "id": "d",
+                "text": "Nothing—opacity is best"
+              }
+            ],
+            "explanation": "Documentation builds trust and sets correct expectations."
+          }
+        },
+        {
+          "id": "ethics-in-ai-privacy-and-governance",
+          "slug": "privacy-and-governance",
+          "title": "Privacy & Governance",
+          "module": "Principles",
+          "order": 3,
+          "duration": "13 min",
+          "contentFile": "privacy-and-governance.md",
+          "demo": null,
+          "quiz": {
+            "question": "Data minimization means:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Collect only what you need for the task",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Store all user data forever"
+              },
+              {
+                "id": "c",
+                "text": "Share logs publicly"
+              },
+              {
+                "id": "d",
+                "text": "Skip consent"
+              }
+            ],
+            "explanation": "Less data reduces risk and compliance burden."
+          }
+        },
+        {
+          "id": "ethics-in-ai-ethics-capstone",
+          "slug": "ethics-capstone",
+          "title": "Capstone: Ethics Review",
+          "module": "Principles",
+          "order": 4,
+          "duration": "16 min",
+          "contentFile": "ethics-capstone.md",
+          "demo": null,
+          "quiz": {
+            "question": "An ethics review should happen:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Before deployment, with diverse stakeholders",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only after a scandal"
+              },
+              {
+                "id": "c",
+                "text": "Never for startups"
+              },
+              {
+                "id": "d",
+                "text": "Only for research papers"
+              }
+            ],
+            "explanation": "Proactive review prevents harm and regulatory surprises."
+          }
+        }
+      ]
+    }
+  ]
+}

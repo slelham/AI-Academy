@@ -1,0 +1,142 @@
+{
+  "courseId": "advanced-transformer-architectures",
+  "modules": [
+    {
+      "title": "Architectures",
+      "lessons": [
+        {
+          "id": "advanced-transformer-architectures-attention-variants",
+          "slug": "attention-variants",
+          "title": "Attention Variants",
+          "module": "Architectures",
+          "order": 1,
+          "duration": "18 min",
+          "contentFile": "attention-variants.md",
+          "demo": null,
+          "quiz": {
+            "question": "Efficient attention variants aim to:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Reduce compute while preserving quality",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Remove all context"
+              },
+              {
+                "id": "c",
+                "text": "Increase cost only"
+              },
+              {
+                "id": "d",
+                "text": "Disable GPUs"
+              }
+            ],
+            "explanation": "Long contexts need sub-quadratic tricks."
+          }
+        },
+        {
+          "id": "advanced-transformer-architectures-mixture-of-experts",
+          "slug": "mixture-of-experts",
+          "title": "Mixture of Experts (MoE)",
+          "module": "Architectures",
+          "order": 2,
+          "duration": "17 min",
+          "contentFile": "mixture-of-experts.md",
+          "demo": null,
+          "quiz": {
+            "question": "MoE models route tokens to:",
+            "options": [
+              {
+                "id": "a",
+                "text": "A subset of expert subnetworks",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Every parameter always"
+              },
+              {
+                "id": "c",
+                "text": "Only the tokenizer"
+              },
+              {
+                "id": "d",
+                "text": "External DNS"
+              }
+            ],
+            "explanation": "Routing sparsely activates experts per token."
+          }
+        },
+        {
+          "id": "advanced-transformer-architectures-long-context-techniques",
+          "slug": "long-context-techniques",
+          "title": "Long-Context Techniques",
+          "module": "Architectures",
+          "order": 3,
+          "duration": "16 min",
+          "contentFile": "long-context-techniques.md",
+          "demo": null,
+          "quiz": {
+            "question": "RAG helps long documents by:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Retrieving relevant chunks into context",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Deleting the prompt"
+              },
+              {
+                "id": "c",
+                "text": "Ignoring user questions"
+              },
+              {
+                "id": "d",
+                "text": "Only using 1 token"
+              }
+            ],
+            "explanation": "Retrieval augments limited context windows."
+          }
+        },
+        {
+          "id": "advanced-transformer-architectures-transformers-capstone",
+          "slug": "transformers-capstone",
+          "title": "Capstone: Architecture Tradeoff Memo",
+          "module": "Architectures",
+          "order": 4,
+          "duration": "15 min",
+          "contentFile": "transformers-capstone.md",
+          "demo": null,
+          "quiz": {
+            "question": "Architecture choice should be driven by:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Latency, cost, and quality targets",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Hype only"
+              },
+              {
+                "id": "c",
+                "text": "Random benchmarks"
+              },
+              {
+                "id": "d",
+                "text": "Logo design"
+              }
+            ],
+            "explanation": "Engineering constraints pick architectures."
+          }
+        }
+      ]
+    }
+  ]
+}

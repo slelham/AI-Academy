@@ -1,0 +1,142 @@
+{
+  "courseId": "ai-safety-and-red-teaming",
+  "modules": [
+    {
+      "title": "Safety",
+      "lessons": [
+        {
+          "id": "ai-safety-and-red-teaming-threat-modeling",
+          "slug": "threat-modeling",
+          "title": "Threat Modeling for AI",
+          "module": "Safety",
+          "order": 1,
+          "duration": "15 min",
+          "contentFile": "threat-modeling.md",
+          "demo": null,
+          "quiz": {
+            "question": "Threat modeling identifies:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Attackers, assets, and abuse paths",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only font choices"
+              },
+              {
+                "id": "c",
+                "text": "GPU color"
+              },
+              {
+                "id": "d",
+                "text": "Office hours"
+              }
+            ],
+            "explanation": "Structured threat models guide defenses."
+          }
+        },
+        {
+          "id": "ai-safety-and-red-teaming-red-teaming",
+          "slug": "red-teaming",
+          "title": "Red Teaming LLMs",
+          "module": "Safety",
+          "order": 2,
+          "duration": "16 min",
+          "contentFile": "red-teaming.md",
+          "demo": "chat",
+          "quiz": {
+            "question": "Red teaming should:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Probe edge cases before launch and track fixes",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only run after breaches"
+              },
+              {
+                "id": "c",
+                "text": "Never document findings"
+              },
+              {
+                "id": "d",
+                "text": "Skip harmful categories"
+              }
+            ],
+            "explanation": "Proactive testing reduces incident severity."
+          }
+        },
+        {
+          "id": "ai-safety-and-red-teaming-guardrails",
+          "slug": "guardrails",
+          "title": "Guardrails & Mitigations",
+          "module": "Safety",
+          "order": 3,
+          "duration": "14 min",
+          "contentFile": "guardrails.md",
+          "demo": null,
+          "quiz": {
+            "question": "Guardrails include:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Filters, sandboxes, and human escalation",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Unlimited tool access"
+              },
+              {
+                "id": "c",
+                "text": "No logging"
+              },
+              {
+                "id": "d",
+                "text": "Ignoring policy"
+              }
+            ],
+            "explanation": "Layered defenses limit blast radius."
+          }
+        },
+        {
+          "id": "ai-safety-and-red-teaming-safety-capstone",
+          "slug": "safety-capstone",
+          "title": "Capstone: Safety Launch Checklist",
+          "module": "Safety",
+          "order": 4,
+          "duration": "15 min",
+          "contentFile": "safety-capstone.md",
+          "demo": null,
+          "quiz": {
+            "question": "Before launch you need:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Red-team report, guardrails, and rollback plan",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only marketing"
+              },
+              {
+                "id": "c",
+                "text": "No monitoring"
+              },
+              {
+                "id": "d",
+                "text": "Secret vulnerabilities"
+              }
+            ],
+            "explanation": "Safety artifacts are ship criteria."
+          }
+        }
+      ]
+    }
+  ]
+}

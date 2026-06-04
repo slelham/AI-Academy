@@ -1,0 +1,142 @@
+{
+  "courseId": "natural-language-processing",
+  "modules": [
+    {
+      "title": "Language models",
+      "lessons": [
+        {
+          "id": "natural-language-processing-tokenization-and-embeddings",
+          "slug": "tokenization-and-embeddings",
+          "title": "Tokenization & Embeddings",
+          "module": "Language models",
+          "order": 1,
+          "duration": "15 min",
+          "contentFile": "tokenization-and-embeddings.md",
+          "demo": null,
+          "quiz": {
+            "question": "Tokenization splits text into:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Subword units the model can process",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only sentences"
+              },
+              {
+                "id": "c",
+                "text": "Pixels"
+              },
+              {
+                "id": "d",
+                "text": "Database rows only"
+              }
+            ],
+            "explanation": "Subword tokens balance vocabulary size and coverage."
+          }
+        },
+        {
+          "id": "natural-language-processing-transformers-for-nlp",
+          "slug": "transformers-for-nlp",
+          "title": "Transformers for NLP",
+          "module": "Language models",
+          "order": 2,
+          "duration": "16 min",
+          "contentFile": "transformers-for-nlp.md",
+          "demo": null,
+          "quiz": {
+            "question": "Self-attention allows the model to:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Relate each token to others in context",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Ignore word order"
+              },
+              {
+                "id": "c",
+                "text": "Only read one word"
+              },
+              {
+                "id": "d",
+                "text": "Skip embeddings"
+              }
+            ],
+            "explanation": "Attention builds contextual representations per token."
+          }
+        },
+        {
+          "id": "natural-language-processing-nlp-tasks",
+          "slug": "nlp-tasks",
+          "title": "Common NLP Tasks",
+          "module": "Language models",
+          "order": 3,
+          "duration": "13 min",
+          "contentFile": "nlp-tasks.md",
+          "demo": null,
+          "quiz": {
+            "question": "Sentiment analysis assigns:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Emotional tone or polarity labels",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Image bounding boxes"
+              },
+              {
+                "id": "c",
+                "text": "GPU temperature"
+              },
+              {
+                "id": "d",
+                "text": "File permissions"
+              }
+            ],
+            "explanation": "Sentiment classifies opinion polarity in text."
+          }
+        },
+        {
+          "id": "natural-language-processing-nlp-capstone",
+          "slug": "nlp-capstone",
+          "title": "Capstone: NLP Feature Spec",
+          "module": "Language models",
+          "order": 4,
+          "duration": "14 min",
+          "contentFile": "nlp-capstone.md",
+          "demo": "chat",
+          "quiz": {
+            "question": "Production NLP features need:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Evaluation sets and monitoring for drift",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only demo prompts"
+              },
+              {
+                "id": "c",
+                "text": "No privacy review"
+              },
+              {
+                "id": "d",
+                "text": "Infinite latency"
+              }
+            ],
+            "explanation": "NLP in prod requires ongoing measurement."
+          }
+        }
+      ]
+    }
+  ]
+}

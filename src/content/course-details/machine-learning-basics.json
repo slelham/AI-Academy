@@ -1,0 +1,147 @@
+{
+  "courseId": "machine-learning-basics",
+  "modules": [
+    {
+      "title": "Core concepts",
+      "lessons": [
+        {
+          "id": "machine-learning-basics-supervised-learning",
+          "slug": "supervised-learning",
+          "title": "Supervised Learning",
+          "module": "Core concepts",
+          "order": 1,
+          "duration": "15 min",
+          "contentFile": "supervised-learning.md",
+          "demo": "ml-playground",
+          "quiz": {
+            "question": "Supervised learning requires:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Labeled training examples",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "No labels at all"
+              },
+              {
+                "id": "c",
+                "text": "Only random outputs"
+              },
+              {
+                "id": "d",
+                "text": "Manual rules for every case"
+              }
+            ],
+            "explanation": "Labels tell the model what correct predictions look like."
+          }
+        },
+        {
+          "id": "machine-learning-basics-unsupervised-learning",
+          "slug": "unsupervised-learning",
+          "title": "Unsupervised Learning",
+          "module": "Core concepts",
+          "order": 2,
+          "duration": "12 min",
+          "contentFile": "unsupervised-learning.md",
+          "demo": null,
+          "quiz": {
+            "question": "Clustering is an example of:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Unsupervised learning",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Supervised regression"
+              },
+              {
+                "id": "c",
+                "text": "Reinforcement learning only"
+              },
+              {
+                "id": "d",
+                "text": "Manual prompting"
+              }
+            ],
+            "explanation": "Clustering discovers groups without predefined labels."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Practice",
+      "lessons": [
+        {
+          "id": "machine-learning-basics-classification-vs-regression",
+          "slug": "classification-vs-regression",
+          "title": "Classification vs Regression",
+          "module": "Practice",
+          "order": 1,
+          "duration": "14 min",
+          "contentFile": "classification-vs-regression.md",
+          "demo": "ml-playground",
+          "quiz": {
+            "question": "Predicting house price in dollars is:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Regression",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Binary classification"
+              },
+              {
+                "id": "c",
+                "text": "Clustering only"
+              },
+              {
+                "id": "d",
+                "text": "Prompt engineering"
+              }
+            ],
+            "explanation": "Regression predicts continuous numeric values."
+          }
+        },
+        {
+          "id": "machine-learning-basics-model-evaluation",
+          "slug": "model-evaluation",
+          "title": "Model Evaluation & Baselines",
+          "module": "Practice",
+          "order": 2,
+          "duration": "16 min",
+          "contentFile": "model-evaluation.md",
+          "demo": null,
+          "quiz": {
+            "question": "A baseline helps you:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Know if your model adds real value",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Skip testing entirely"
+              },
+              {
+                "id": "c",
+                "text": "Increase overfitting"
+              },
+              {
+                "id": "d",
+                "text": "Remove labels"
+              }
+            ],
+            "explanation": "Baselines anchor expectations—beats random/mean or it is not ready."
+          }
+        }
+      ]
+    }
+  ]
+}

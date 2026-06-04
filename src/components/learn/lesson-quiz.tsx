@@ -10,12 +10,14 @@ interface LessonQuizProps {
   quiz: LessonQuiz;
   courseSlug: string;
   lessonSlug: string;
+  isFinalLesson?: boolean;
 }
 
 export function LessonQuizComponent({
   quiz,
   courseSlug,
   lessonSlug,
+  isFinalLesson = false,
 }: LessonQuizProps) {
   const [selected, setSelected] = useState<string | null>(null);
   const [submitted, setSubmitted] = useState(false);
@@ -36,7 +38,14 @@ export function LessonQuizComponent({
 
   return (
     <div className="mt-10 rounded-xl border border-[var(--border)] bg-[var(--card)] p-6">
-      <h3 className="text-lg font-semibold mb-4">Quick Check</h3>
+      <h3 className="text-lg font-semibold mb-1">
+        {isFinalLesson ? "Course Final Quiz" : "Lesson Quiz"}
+      </h3>
+      <p className="text-sm text-[var(--muted-foreground)] mb-4">
+        {isFinalLesson
+          ? "Pass this quiz to complete the course and save your progress."
+          : "Check your understanding before moving on."}
+      </p>
       <p className="mb-4">{quiz.question}</p>
       <div className="space-y-2" role="radiogroup" aria-label="Quiz options">
         {quiz.options.map((opt) => {

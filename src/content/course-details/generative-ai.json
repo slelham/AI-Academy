@@ -1,0 +1,142 @@
+{
+  "courseId": "generative-ai",
+  "modules": [
+    {
+      "title": "Generative models",
+      "lessons": [
+        {
+          "id": "generative-ai-what-is-generative-ai",
+          "slug": "what-is-generative-ai",
+          "title": "What is Generative AI?",
+          "module": "Generative models",
+          "order": 1,
+          "duration": "14 min",
+          "contentFile": "what-is-generative-ai.md",
+          "demo": null,
+          "quiz": {
+            "question": "Generative models primarily:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Create new samples resembling training data",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only sort labeled emails"
+              },
+              {
+                "id": "c",
+                "text": "Never use neural networks"
+              },
+              {
+                "id": "d",
+                "text": "Replace all human review"
+              }
+            ],
+            "explanation": "Generative models learn data distributions to produce novel outputs."
+          }
+        },
+        {
+          "id": "generative-ai-text-and-image-generation",
+          "slug": "text-and-image-generation",
+          "title": "Text & Image Generation",
+          "module": "Generative models",
+          "order": 2,
+          "duration": "16 min",
+          "contentFile": "text-and-image-generation.md",
+          "demo": "image-prompt",
+          "quiz": {
+            "question": "Diffusion models generate images by:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Gradually denoising from random noise",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Copying pixels from a database only"
+              },
+              {
+                "id": "c",
+                "text": "Sorting filenames"
+              },
+              {
+                "id": "d",
+                "text": "Ignoring the prompt"
+              }
+            ],
+            "explanation": "Diffusion learns to reverse a noise process conditioned on text."
+          }
+        },
+        {
+          "id": "generative-ai-risks-and-responsible-use",
+          "slug": "risks-and-responsible-use",
+          "title": "Risks & Responsible Use",
+          "module": "Generative models",
+          "order": 3,
+          "duration": "12 min",
+          "contentFile": "risks-and-responsible-use.md",
+          "demo": null,
+          "quiz": {
+            "question": "Hallucination in LLMs means:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Plausible-sounding but incorrect outputs",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Perfect factual recall"
+              },
+              {
+                "id": "c",
+                "text": "Hardware overheating"
+              },
+              {
+                "id": "d",
+                "text": "Only image blur"
+              }
+            ],
+            "explanation": "Models optimize fluency—not truth—so verification is essential."
+          }
+        },
+        {
+          "id": "generative-ai-generative-ai-capstone",
+          "slug": "generative-ai-capstone",
+          "title": "Capstone: Generative AI Plan",
+          "module": "Generative models",
+          "order": 4,
+          "duration": "14 min",
+          "contentFile": "generative-ai-capstone.md",
+          "demo": "chat",
+          "quiz": {
+            "question": "Before launching a generative feature you should define:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Success metrics, safety checks, and human review",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only viral marketing"
+              },
+              {
+                "id": "c",
+                "text": "No evaluation"
+              },
+              {
+                "id": "d",
+                "text": "Unlimited unfiltered output"
+              }
+            ],
+            "explanation": "Generative products need governance like any production system."
+          }
+        }
+      ]
+    }
+  ]
+}

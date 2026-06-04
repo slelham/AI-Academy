@@ -1,0 +1,142 @@
+{
+  "courseId": "advanced-rag-systems",
+  "modules": [
+    {
+      "title": "RAG",
+      "lessons": [
+        {
+          "id": "advanced-rag-systems-chunking-strategies",
+          "slug": "chunking-strategies",
+          "title": "Chunking Strategies",
+          "module": "RAG",
+          "order": 1,
+          "duration": "15 min",
+          "contentFile": "chunking-strategies.md",
+          "demo": null,
+          "quiz": {
+            "question": "Bad chunking often causes:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Missing context in retrieved passages",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Faster GPUs"
+              },
+              {
+                "id": "c",
+                "text": "Better privacy"
+              },
+              {
+                "id": "d",
+                "text": "Lower token costs always"
+              }
+            ],
+            "explanation": "Splits can sever sentences and facts."
+          }
+        },
+        {
+          "id": "advanced-rag-systems-hybrid-search",
+          "slug": "hybrid-search",
+          "title": "Hybrid Search",
+          "module": "RAG",
+          "order": 2,
+          "duration": "16 min",
+          "contentFile": "hybrid-search.md",
+          "demo": null,
+          "quiz": {
+            "question": "Hybrid search combines:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Keyword and vector retrieval",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only random guesses"
+              },
+              {
+                "id": "c",
+                "text": "Image pixels only"
+              },
+              {
+                "id": "d",
+                "text": "Manual scroll"
+              }
+            ],
+            "explanation": "Lexical + semantic covers different failure modes."
+          }
+        },
+        {
+          "id": "advanced-rag-systems-rag-evaluation",
+          "slug": "rag-evaluation",
+          "title": "RAG Evaluation",
+          "module": "RAG",
+          "order": 3,
+          "duration": "14 min",
+          "contentFile": "rag-evaluation.md",
+          "demo": "chat",
+          "quiz": {
+            "question": "RAG eval should include:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Retrieval quality and answer faithfulness",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only latency"
+              },
+              {
+                "id": "c",
+                "text": "UI color"
+              },
+              {
+                "id": "d",
+                "text": "Nothing"
+              }
+            ],
+            "explanation": "Both retrieval and generation must be scored."
+          }
+        },
+        {
+          "id": "advanced-rag-systems-rag-capstone",
+          "slug": "rag-capstone",
+          "title": "Capstone: RAG Stack Design",
+          "module": "RAG",
+          "order": 4,
+          "duration": "16 min",
+          "contentFile": "rag-capstone.md",
+          "demo": "chat",
+          "quiz": {
+            "question": "Production RAG needs:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Golden eval set and regression tests",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "No citations"
+              },
+              {
+                "id": "c",
+                "text": "Single chunk size forever"
+              },
+              {
+                "id": "d",
+                "text": "Unlimited hallucination"
+              }
+            ],
+            "explanation": "Regression tests catch retrieval regressions."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -19,14 +19,11 @@ export function getAdvancedCourses(): Course[] {
   return getCourses().filter((c) => c.level === "Advanced");
 }
 
-/** Slugs with course-details/*.json — keep in sync when adding interactive courses */
-export const PLAYABLE_COURSE_SLUGS = [
-  "introduction-to-prompt-engineering",
-  "fine-tuning-large-language-models",
-] as const;
+/** All catalog courses have full lesson content */
+export const PLAYABLE_COURSE_SLUGS = getCourses().map((c) => c.slug);
 
 export function isCoursePlayable(slug: string): boolean {
-  return (PLAYABLE_COURSE_SLUGS as readonly string[]).includes(slug);
+  return PLAYABLE_COURSE_SLUGS.includes(slug);
 }
 
 export function getBlogPosts(): BlogPost[] {
@@ -78,6 +75,6 @@ export const testimonials: Testimonial[] = [
 
 export const siteStats = {
   students: "12,500+",
-  courses: "15",
+  courses: String(getCourses().length),
   successRate: "94%",
 };

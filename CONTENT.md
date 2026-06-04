@@ -35,9 +35,12 @@ How to add courses, lessons, blog posts, and resources. All content lives under 
    - `"demo": "chat" | "image-prompt" | "ml-playground"`
    - `"quiz": { "question", "options", "explanation" }`
 
-5. Add the slug to `PLAYABLE_COURSE_SLUGS` in `src/lib/content.ts`.
+5. Run `node scripts/generate-courses.mjs` or add files manually, then sync counts:
+   `node -e` script in README or update `lessonsCount` in `courses.json`.
 
 6. Visit `/learn/{slug}/{lesson-slug}` to preview.
+
+All catalog courses are playable when `course-details/{slug}.json` exists. Each lesson should include a `quiz`; the last lesson shows as **Course Final Quiz** in the player.
 
 ## Lesson markdown tips
 

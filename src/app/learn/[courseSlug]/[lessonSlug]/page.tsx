@@ -59,6 +59,7 @@ export default async function LessonPage({ params }: Props) {
               quiz={lesson.quiz}
               courseSlug={courseSlug}
               lessonSlug={lessonSlug}
+              isFinalLesson={!next}
             />
           )}
           <nav className="mt-10 flex justify-between gap-4 border-t border-[var(--border)] pt-6">

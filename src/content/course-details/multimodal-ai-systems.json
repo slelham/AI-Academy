@@ -1,0 +1,142 @@
+{
+  "courseId": "multimodal-ai-systems",
+  "modules": [
+    {
+      "title": "Multimodal",
+      "lessons": [
+        {
+          "id": "multimodal-ai-systems-vision-language-models",
+          "slug": "vision-language-models",
+          "title": "Vision-Language Models",
+          "module": "Multimodal",
+          "order": 1,
+          "duration": "17 min",
+          "contentFile": "vision-language-models.md",
+          "demo": "image-prompt",
+          "quiz": {
+            "question": "Vision-language models connect:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Images and text in a shared representation",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only spreadsheets"
+              },
+              {
+                "id": "c",
+                "text": "Audio only"
+              },
+              {
+                "id": "d",
+                "text": "DNS only"
+              }
+            ],
+            "explanation": "Shared embeddings enable cross-modal search and QA."
+          }
+        },
+        {
+          "id": "multimodal-ai-systems-cross-modal-retrieval",
+          "slug": "cross-modal-retrieval",
+          "title": "Cross-Modal Retrieval",
+          "module": "Multimodal",
+          "order": 2,
+          "duration": "14 min",
+          "contentFile": "cross-modal-retrieval.md",
+          "demo": null,
+          "quiz": {
+            "question": "Cross-modal search typically uses:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Embedding similarity in a shared space",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Manual filenames only"
+              },
+              {
+                "id": "c",
+                "text": "Random sorting"
+              },
+              {
+                "id": "d",
+                "text": "Hex color codes only"
+              }
+            ],
+            "explanation": "Embeddings align modalities for retrieval."
+          }
+        },
+        {
+          "id": "multimodal-ai-systems-building-multimodal-apps",
+          "slug": "building-multimodal-apps",
+          "title": "Building Multimodal Apps",
+          "module": "Multimodal",
+          "order": 3,
+          "duration": "16 min",
+          "contentFile": "building-multimodal-apps.md",
+          "demo": "chat",
+          "quiz": {
+            "question": "Multimodal apps should:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Validate outputs and disclose AI involvement",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Hide uncertainty"
+              },
+              {
+                "id": "c",
+                "text": "Skip preprocessing"
+              },
+              {
+                "id": "d",
+                "text": "Never test"
+              }
+            ],
+            "explanation": "Users need transparency and safeguards."
+          }
+        },
+        {
+          "id": "multimodal-ai-systems-multimodal-capstone",
+          "slug": "multimodal-capstone",
+          "title": "Capstone: Multimodal PRD",
+          "module": "Multimodal",
+          "order": 4,
+          "duration": "15 min",
+          "contentFile": "multimodal-capstone.md",
+          "demo": null,
+          "quiz": {
+            "question": "A multimodal PRD defines:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Inputs per modality and evaluation metrics",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only font size"
+              },
+              {
+                "id": "c",
+                "text": "No users"
+              },
+              {
+                "id": "d",
+                "text": "Infinite cost"
+              }
+            ],
+            "explanation": "Per-modality specs prevent integration surprises."
+          }
+        }
+      ]
+    }
+  ]
+}

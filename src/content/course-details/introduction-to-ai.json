@@ -1,0 +1,147 @@
+{
+  "courseId": "introduction-to-ai",
+  "modules": [
+    {
+      "title": "What is AI?",
+      "lessons": [
+        {
+          "id": "introduction-to-ai-what-is-artificial-intelligence",
+          "slug": "what-is-artificial-intelligence",
+          "title": "What is Artificial Intelligence?",
+          "module": "What is AI?",
+          "order": 1,
+          "duration": "14 min",
+          "contentFile": "what-is-artificial-intelligence.md",
+          "demo": null,
+          "quiz": {
+            "question": "Today's deployed AI systems are mostly:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Artificial General Intelligence"
+              },
+              {
+                "id": "b",
+                "text": "Narrow AI specialized for specific tasks",
+                "correct": true
+              },
+              {
+                "id": "c",
+                "text": "Fully conscious software"
+              },
+              {
+                "id": "d",
+                "text": "Only rule-based if-else programs"
+              }
+            ],
+            "explanation": "Commercial AI today is narrow—great at defined tasks, not general human-level cognition."
+          }
+        },
+        {
+          "id": "introduction-to-ai-history-and-milestones",
+          "slug": "history-and-milestones",
+          "title": "History & Key Milestones",
+          "module": "What is AI?",
+          "order": 2,
+          "duration": "12 min",
+          "contentFile": "history-and-milestones.md",
+          "demo": null,
+          "quiz": {
+            "question": "The transformer architecture primarily improved:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Only spreadsheet formulas"
+              },
+              {
+                "id": "b",
+                "text": "Sequence modeling with attention mechanisms",
+                "correct": true
+              },
+              {
+                "id": "c",
+                "text": "Manual data entry speed"
+              },
+              {
+                "id": "d",
+                "text": "Hardware cooling"
+              }
+            ],
+            "explanation": "Transformers revolutionized NLP and later multimodal AI via scalable attention."
+          }
+        }
+      ]
+    },
+    {
+      "title": "How it works",
+      "lessons": [
+        {
+          "id": "introduction-to-ai-data-models-and-training",
+          "slug": "data-models-and-training",
+          "title": "Data, Models & Training",
+          "module": "How it works",
+          "order": 1,
+          "duration": "16 min",
+          "contentFile": "data-models-and-training.md",
+          "demo": null,
+          "quiz": {
+            "question": "Overfitting means the model:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Works worse on training data"
+              },
+              {
+                "id": "b",
+                "text": "Memorizes training noise and fails on new data",
+                "correct": true
+              },
+              {
+                "id": "c",
+                "text": "Uses too little data"
+              },
+              {
+                "id": "d",
+                "text": "Has no parameters"
+              }
+            ],
+            "explanation": "Overfit models chase quirks of the training set instead of general patterns."
+          }
+        },
+        {
+          "id": "introduction-to-ai-ai-in-everyday-life",
+          "slug": "ai-in-everyday-life",
+          "title": "AI in Everyday Life",
+          "module": "How it works",
+          "order": 2,
+          "duration": "10 min",
+          "contentFile": "ai-in-everyday-life.md",
+          "demo": null,
+          "quiz": {
+            "question": "A responsible question when using AI products is:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Who is harmed if the system is wrong?",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "How to disable all logging forever"
+              },
+              {
+                "id": "c",
+                "text": "Whether it is sentient"
+              },
+              {
+                "id": "d",
+                "text": "Only whether it is free"
+              }
+            ],
+            "explanation": "Impact analysis helps you use AI thoughtfully in real decisions."
+          }
+        }
+      ]
+    }
+  ]
+}

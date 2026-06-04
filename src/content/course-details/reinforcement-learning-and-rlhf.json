@@ -1,0 +1,142 @@
+{
+  "courseId": "reinforcement-learning-and-rlhf",
+  "modules": [
+    {
+      "title": "RL & alignment",
+      "lessons": [
+        {
+          "id": "reinforcement-learning-and-rlhf-rl-fundamentals",
+          "slug": "rl-fundamentals",
+          "title": "RL Fundamentals",
+          "module": "RL & alignment",
+          "order": 1,
+          "duration": "18 min",
+          "contentFile": "rl-fundamentals.md",
+          "demo": null,
+          "quiz": {
+            "question": "Reinforcement learning optimizes:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Cumulative reward from actions",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only static labels"
+              },
+              {
+                "id": "c",
+                "text": "Pixel brightness"
+              },
+              {
+                "id": "d",
+                "text": "Markdown syntax"
+              }
+            ],
+            "explanation": "Policies learn behaviors that maximize expected reward."
+          }
+        },
+        {
+          "id": "reinforcement-learning-and-rlhf-reward-models",
+          "slug": "reward-models",
+          "title": "Reward Models",
+          "module": "RL & alignment",
+          "order": 2,
+          "duration": "16 min",
+          "contentFile": "reward-models.md",
+          "demo": null,
+          "quiz": {
+            "question": "Reward models learn from:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Human preference comparisons",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only random noise"
+              },
+              {
+                "id": "c",
+                "text": "Compiler errors"
+              },
+              {
+                "id": "d",
+                "text": "DNS records"
+              }
+            ],
+            "explanation": "Preference data encodes human judgments at scale."
+          }
+        },
+        {
+          "id": "reinforcement-learning-and-rlhf-rlhf-pipeline",
+          "slug": "rlhf-pipeline",
+          "title": "The RLHF Pipeline",
+          "module": "RL & alignment",
+          "order": 3,
+          "duration": "20 min",
+          "contentFile": "rlhf-pipeline.md",
+          "demo": null,
+          "quiz": {
+            "question": "RLHF typically follows:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Pretrain → SFT → reward model → policy optimization",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only pretraining"
+              },
+              {
+                "id": "c",
+                "text": "Deleting all safety data"
+              },
+              {
+                "id": "d",
+                "text": "RGB color tuning"
+              }
+            ],
+            "explanation": "This stack aligns assistants with human preferences."
+          }
+        },
+        {
+          "id": "reinforcement-learning-and-rlhf-rlhf-capstone",
+          "slug": "rlhf-capstone",
+          "title": "Capstone: Alignment Brief",
+          "module": "RL & alignment",
+          "order": 4,
+          "duration": "16 min",
+          "contentFile": "rlhf-capstone.md",
+          "demo": null,
+          "quiz": {
+            "question": "Alignment specs should define:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Desired behaviors and clear penalties for harm",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only model color"
+              },
+              {
+                "id": "c",
+                "text": "Maximum hallucination"
+              },
+              {
+                "id": "d",
+                "text": "No human input"
+              }
+            ],
+            "explanation": "Explicit rewards/penalties guide training and eval."
+          }
+        }
+      ]
+    }
+  ]
+}

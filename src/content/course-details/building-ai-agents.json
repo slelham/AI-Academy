@@ -1,0 +1,142 @@
+{
+  "courseId": "building-ai-agents",
+  "modules": [
+    {
+      "title": "Agent design",
+      "lessons": [
+        {
+          "id": "building-ai-agents-what-is-an-ai-agent",
+          "slug": "what-is-an-ai-agent",
+          "title": "What is an AI Agent?",
+          "module": "Agent design",
+          "order": 1,
+          "duration": "14 min",
+          "contentFile": "what-is-an-ai-agent.md",
+          "demo": null,
+          "quiz": {
+            "question": "An AI agent typically combines:",
+            "options": [
+              {
+                "id": "a",
+                "text": "LLM reasoning with tools and memory",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only static HTML"
+              },
+              {
+                "id": "c",
+                "text": "A single if-else"
+              },
+              {
+                "id": "d",
+                "text": "No goals"
+              }
+            ],
+            "explanation": "Agents loop: plan → act with tools → observe → repeat."
+          }
+        },
+        {
+          "id": "building-ai-agents-tools-and-memory",
+          "slug": "tools-and-memory",
+          "title": "Tools & Memory",
+          "module": "Agent design",
+          "order": 2,
+          "duration": "16 min",
+          "contentFile": "tools-and-memory.md",
+          "demo": "chat",
+          "quiz": {
+            "question": "Tool calls should use:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Strict schemas and permission checks",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Unrestricted shell on production"
+              },
+              {
+                "id": "c",
+                "text": "No validation"
+              },
+              {
+                "id": "d",
+                "text": "Random APIs"
+              }
+            ],
+            "explanation": "Structured tools reduce injection and accidents."
+          }
+        },
+        {
+          "id": "building-ai-agents-planning-and-orchestration",
+          "slug": "planning-and-orchestration",
+          "title": "Planning & Orchestration",
+          "module": "Agent design",
+          "order": 3,
+          "duration": "15 min",
+          "contentFile": "planning-and-orchestration.md",
+          "demo": null,
+          "quiz": {
+            "question": "Human-in-the-loop is especially important when:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Actions are irreversible or high-stakes",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Generating random poems"
+              },
+              {
+                "id": "c",
+                "text": "Sorting local files privately"
+              },
+              {
+                "id": "d",
+                "text": "Changing UI colors"
+              }
+            ],
+            "explanation": "Approve sends, payments, and deletions before execution."
+          }
+        },
+        {
+          "id": "building-ai-agents-agents-capstone",
+          "slug": "agents-capstone",
+          "title": "Capstone: Agent Architecture",
+          "module": "Agent design",
+          "order": 4,
+          "duration": "18 min",
+          "contentFile": "agents-capstone.md",
+          "demo": "chat",
+          "quiz": {
+            "question": "A production agent architecture documents:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Tools, memory, guardrails, and failure handling",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only logo colors"
+              },
+              {
+                "id": "c",
+                "text": "Nothing—wing it"
+              },
+              {
+                "id": "d",
+                "text": "Only model size"
+              }
+            ],
+            "explanation": "Agents are systems—architecture prevents chaos."
+          }
+        }
+      ]
+    }
+  ]
+}

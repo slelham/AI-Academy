@@ -7,7 +7,7 @@
     "level": "Beginner",
     "topic": "Fundamentals",
     "duration": "4 hours",
-    "lessonsCount": 8,
+    "lessonsCount": 4,
     "featured": true,
     "imageGradient": "from-violet-600 to-indigo-500"
   },
@@ -19,7 +19,7 @@
     "level": "Beginner",
     "topic": "Machine Learning",
     "duration": "6 hours",
-    "lessonsCount": 10,
+    "lessonsCount": 4,
     "featured": true,
     "imageGradient": "from-cyan-500 to-blue-600"
   },
@@ -31,7 +31,7 @@
     "level": "Beginner",
     "topic": "Prompt Engineering",
     "duration": "3 hours",
-    "lessonsCount": 6,
+    "lessonsCount": 5,
     "featured": true,
     "imageGradient": "from-fuchsia-500 to-purple-600"
   },
@@ -43,7 +43,7 @@
     "level": "Intermediate",
     "topic": "Generative AI",
     "duration": "5 hours",
-    "lessonsCount": 9,
+    "lessonsCount": 4,
     "featured": true,
     "imageGradient": "from-amber-500 to-orange-600"
   },
@@ -55,7 +55,7 @@
     "level": "Intermediate",
     "topic": "Ethics",
     "duration": "3 hours",
-    "lessonsCount": 7,
+    "lessonsCount": 4,
     "featured": false,
     "imageGradient": "from-emerald-500 to-teal-600"
   },
@@ -67,7 +67,7 @@
     "level": "Intermediate",
     "topic": "Computer Vision",
     "duration": "5 hours",
-    "lessonsCount": 8,
+    "lessonsCount": 4,
     "featured": false,
     "imageGradient": "from-rose-500 to-pink-600"
   },
@@ -79,7 +79,7 @@
     "level": "Intermediate",
     "topic": "NLP",
     "duration": "6 hours",
-    "lessonsCount": 10,
+    "lessonsCount": 4,
     "featured": false,
     "imageGradient": "from-sky-500 to-indigo-600"
   },
@@ -91,7 +91,7 @@
     "level": "Intermediate",
     "topic": "Generative AI",
     "duration": "4 hours",
-    "lessonsCount": 7,
+    "lessonsCount": 4,
     "featured": false,
     "imageGradient": "from-lime-500 to-green-600"
   },
@@ -115,7 +115,7 @@
     "level": "Advanced",
     "topic": "Machine Learning",
     "duration": "7 hours",
-    "lessonsCount": 9,
+    "lessonsCount": 4,
     "featured": true,
     "imageGradient": "from-red-600 to-orange-700"
   },
@@ -127,7 +127,7 @@
     "level": "Advanced",
     "topic": "MLOps",
     "duration": "6 hours",
-    "lessonsCount": 8,
+    "lessonsCount": 4,
     "featured": false,
     "imageGradient": "from-slate-600 to-zinc-800"
   },
@@ -139,7 +139,7 @@
     "level": "Advanced",
     "topic": "Computer Vision",
     "duration": "7 hours",
-    "lessonsCount": 8,
+    "lessonsCount": 4,
     "featured": false,
     "imageGradient": "from-teal-600 to-cyan-800"
   },
@@ -151,7 +151,7 @@
     "level": "Advanced",
     "topic": "Deep Learning",
     "duration": "9 hours",
-    "lessonsCount": 10,
+    "lessonsCount": 4,
     "featured": false,
     "imageGradient": "from-purple-700 to-fuchsia-900"
   },
@@ -163,7 +163,7 @@
     "level": "Advanced",
     "topic": "NLP",
     "duration": "6 hours",
-    "lessonsCount": 7,
+    "lessonsCount": 4,
     "featured": false,
     "imageGradient": "from-blue-700 to-indigo-900"
   },
@@ -175,7 +175,7 @@
     "level": "Advanced",
     "topic": "Ethics",
     "duration": "5 hours",
-    "lessonsCount": 6,
+    "lessonsCount": 4,
     "featured": false,
     "imageGradient": "from-rose-700 to-red-900"
   }

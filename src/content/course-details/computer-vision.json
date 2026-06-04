@@ -1,0 +1,142 @@
+{
+  "courseId": "computer-vision",
+  "modules": [
+    {
+      "title": "Vision fundamentals",
+      "lessons": [
+        {
+          "id": "computer-vision-images-as-tensors",
+          "slug": "images-as-tensors",
+          "title": "Images as Tensors",
+          "module": "Vision fundamentals",
+          "order": 1,
+          "duration": "14 min",
+          "contentFile": "images-as-tensors.md",
+          "demo": null,
+          "quiz": {
+            "question": "CNNs are especially suited for images because they:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Exploit local spatial patterns with shared filters",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Ignore pixel neighbors"
+              },
+              {
+                "id": "c",
+                "text": "Only work on text"
+              },
+              {
+                "id": "d",
+                "text": "Require no data"
+              }
+            ],
+            "explanation": "Convolutions detect local features hierarchically."
+          }
+        },
+        {
+          "id": "computer-vision-classification-and-detection",
+          "slug": "classification-and-detection",
+          "title": "Classification & Detection",
+          "module": "Vision fundamentals",
+          "order": 2,
+          "duration": "16 min",
+          "contentFile": "classification-and-detection.md",
+          "demo": null,
+          "quiz": {
+            "question": "Object detection outputs:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Bounding boxes and class labels",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only a single word"
+              },
+              {
+                "id": "c",
+                "text": "Audio waveforms"
+              },
+              {
+                "id": "d",
+                "text": "SQL queries"
+              }
+            ],
+            "explanation": "Detection localizes multiple objects per image."
+          }
+        },
+        {
+          "id": "computer-vision-vision-applications",
+          "slug": "vision-applications",
+          "title": "Real-World Applications",
+          "module": "Vision fundamentals",
+          "order": 3,
+          "duration": "12 min",
+          "contentFile": "vision-applications.md",
+          "demo": null,
+          "quiz": {
+            "question": "Safety-critical vision systems should:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Include human oversight and rigorous testing",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Ship without validation"
+              },
+              {
+                "id": "c",
+                "text": "Never log failures"
+              },
+              {
+                "id": "d",
+                "text": "Ignore edge cases"
+              }
+            ],
+            "explanation": "High-stakes domains demand redundancy and monitoring."
+          }
+        },
+        {
+          "id": "computer-vision-vision-capstone",
+          "slug": "vision-capstone",
+          "title": "Capstone: Vision Project Brief",
+          "module": "Vision fundamentals",
+          "order": 4,
+          "duration": "14 min",
+          "contentFile": "vision-capstone.md",
+          "demo": null,
+          "quiz": {
+            "question": "A vision project brief should specify:",
+            "options": [
+              {
+                "id": "a",
+                "text": "Data sources, metrics, and failure modes",
+                "correct": true
+              },
+              {
+                "id": "b",
+                "text": "Only GPU brand"
+              },
+              {
+                "id": "c",
+                "text": "Random architecture"
+              },
+              {
+                "id": "d",
+                "text": "No success criteria"
+              }
+            ],
+            "explanation": "Clear specs prevent expensive rework."
+          }
+        }
+      ]
+    }
+  ]
+}
