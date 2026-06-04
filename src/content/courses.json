@@ -94,5 +94,89 @@
     "lessonsCount": 7,
     "featured": false,
     "imageGradient": "from-lime-500 to-green-600"
+  },
+  {
+    "id": "llm-finetuning",
+    "slug": "fine-tuning-large-language-models",
+    "title": "Fine-Tuning Large Language Models",
+    "description": "Go beyond prompting—learn LoRA, PEFT, dataset curation, evaluation, and safe deployment of customized LLMs.",
+    "level": "Advanced",
+    "topic": "Deep Learning",
+    "duration": "8 hours",
+    "lessonsCount": 6,
+    "featured": true,
+    "imageGradient": "from-indigo-600 to-violet-800"
+  },
+  {
+    "id": "rlhf",
+    "slug": "reinforcement-learning-and-rlhf",
+    "title": "Reinforcement Learning & RLHF",
+    "description": "Understand reward models, preference alignment, PPO intuition, and how ChatGPT-style assistants are trained.",
+    "level": "Advanced",
+    "topic": "Machine Learning",
+    "duration": "7 hours",
+    "lessonsCount": 9,
+    "featured": true,
+    "imageGradient": "from-red-600 to-orange-700"
+  },
+  {
+    "id": "mlops",
+    "slug": "mlops-production-ai",
+    "title": "MLOps & Production AI Systems",
+    "description": "Ship reliable AI—monitoring, versioning, CI/CD for models, feature stores, and incident response at scale.",
+    "level": "Advanced",
+    "topic": "MLOps",
+    "duration": "6 hours",
+    "lessonsCount": 8,
+    "featured": false,
+    "imageGradient": "from-slate-600 to-zinc-800"
+  },
+  {
+    "id": "multimodal",
+    "slug": "multimodal-ai-systems",
+    "title": "Multimodal AI Systems",
+    "description": "Vision-language models, cross-modal embeddings, and building apps that reason over text, images, and audio.",
+    "level": "Advanced",
+    "topic": "Computer Vision",
+    "duration": "7 hours",
+    "lessonsCount": 8,
+    "featured": false,
+    "imageGradient": "from-teal-600 to-cyan-800"
+  },
+  {
+    "id": "transformers-deep",
+    "slug": "advanced-transformer-architectures",
+    "title": "Advanced Transformer Architectures",
+    "description": "Deep dive into attention variants, MoE, long-context techniques, and efficiency tricks used in frontier models.",
+    "level": "Advanced",
+    "topic": "Deep Learning",
+    "duration": "9 hours",
+    "lessonsCount": 10,
+    "featured": false,
+    "imageGradient": "from-purple-700 to-fuchsia-900"
+  },
+  {
+    "id": "rag-advanced",
+    "slug": "advanced-rag-systems",
+    "title": "Advanced RAG Systems",
+    "description": "Hybrid search, re-ranking, chunking strategies, graph RAG, and evaluation frameworks for production retrieval.",
+    "level": "Advanced",
+    "topic": "NLP",
+    "duration": "6 hours",
+    "lessonsCount": 7,
+    "featured": false,
+    "imageGradient": "from-blue-700 to-indigo-900"
+  },
+  {
+    "id": "ai-safety",
+    "slug": "ai-safety-and-red-teaming",
+    "title": "AI Safety & Red Teaming",
+    "description": "Adversarial testing, jailbreak mitigation, guardrails, and building safety layers before launch.",
+    "level": "Advanced",
+    "topic": "Ethics",
+    "duration": "5 hours",
+    "lessonsCount": 6,
+    "featured": false,
+    "imageGradient": "from-rose-700 to-red-900"
   }
 ]

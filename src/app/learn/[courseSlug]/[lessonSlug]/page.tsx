@@ -11,7 +11,7 @@ import {
   getLessonBySlug,
   getLessonContent,
   getAllLessonsForCourse,
-} from "@/lib/content";
+} from "@/lib/content-server";
 
 interface Props {
   params: Promise<{ courseSlug: string; lessonSlug: string }>;

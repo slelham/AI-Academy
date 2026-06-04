@@ -1,6 +1,7 @@
 import { notFound, redirect } from "next/navigation";
 import Link from "next/link";
-import { getCourseBySlug, getCourseDetail } from "@/lib/content";
+import { getCourseBySlug } from "@/lib/content";
+import { getCourseDetail } from "@/lib/content-server";
 import { Button } from "@/components/ui/button";
 
 interface Props {

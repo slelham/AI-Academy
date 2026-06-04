@@ -6,7 +6,9 @@ export type CourseTopic =
   | "Generative AI"
   | "Ethics"
   | "Computer Vision"
-  | "NLP";
+  | "NLP"
+  | "Deep Learning"
+  | "MLOps";
 
 export interface Course {
   id: string;

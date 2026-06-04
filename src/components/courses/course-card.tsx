@@ -4,8 +4,12 @@ import { Card, CardContent, CardFooter, CardHeader, CardTitle, CardDescription }
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import type { Course } from "@/types/content";
+import { isCoursePlayable } from "@/lib/content";
 
 export function CourseCard({ course }: { course: Course }) {
+  const enrollHref = isCoursePlayable(course.slug)
+    ? `/learn/${course.slug}`
+    : `/courses#${course.slug}`;
   return (
     <Card className="flex flex-col overflow-hidden h-full">
       <div
@@ -32,14 +36,8 @@ export function CourseCard({ course }: { course: Course }) {
       </CardContent>
       <CardFooter className="mt-auto">
         <Button asChild className="w-full">
-          <Link
-            href={
-              course.slug === "introduction-to-prompt-engineering"
-                ? `/learn/${course.slug}`
-                : `/courses#${course.slug}`
-            }
-          >
-            Enroll
+          <Link href={enrollHref}>
+            {isCoursePlayable(course.slug) ? "Start course" : "Enroll"}
           </Link>
         </Button>
       </CardFooter>

@@ -15,6 +15,8 @@ const topics: (CourseTopic | "All")[] = [
   "Ethics",
   "Computer Vision",
   "NLP",
+  "Deep Learning",
+  "MLOps",
 ];
 
 export function CoursesGrid({ courses }: { courses: Course[] }) {

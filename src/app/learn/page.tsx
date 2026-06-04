@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight, FlaskConical } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { getCourses, getCourseDetail } from "@/lib/content";
+import { getCourses, getAdvancedCourses, isCoursePlayable } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Learn",
@@ -13,9 +13,8 @@ export const metadata: Metadata = {
 
 export default function LearnPage() {
   const courses = getCourses();
-  const playable = courses.filter(
-    (c) => getCourseDetail(c.slug)?.modules.length
-  );
+  const playable = courses.filter((c) => isCoursePlayable(c.slug));
+  const advanced = getAdvancedCourses();
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
@@ -27,22 +26,59 @@ export default function LearnPage() {
         </p>
       </div>
 
-      <Card className="mb-10 border-[var(--primary)]/30 bg-gradient-to-br from-indigo-500/5 to-violet-500/5">
-        <CardHeader>
-          <CardTitle>Featured: Introduction to Prompt Engineering</CardTitle>
-          <CardDescription>
-            5 lessons · quizzes · chat & image demos · Steven Lelham
-          </CardDescription>
-        </CardHeader>
-        <CardContent>
-          <Button asChild>
-            <Link href="/learn/introduction-to-prompt-engineering/what-is-prompt-engineering">
-              Open course
-              <ArrowRight className="ml-1 h-4 w-4" />
-            </Link>
-          </Button>
-        </CardContent>
-      </Card>
+      <div className="grid gap-6 md:grid-cols-2 mb-10">
+        <Card className="border-[var(--primary)]/30 bg-gradient-to-br from-indigo-500/5 to-violet-500/5">
+          <CardHeader>
+            <CardTitle className="text-lg">Beginner · Prompt Engineering</CardTitle>
+            <CardDescription>
+              5 lessons · quizzes · chat & image demos
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <Button asChild>
+              <Link href="/learn/introduction-to-prompt-engineering/what-is-prompt-engineering">
+                Open course
+                <ArrowRight className="ml-1 h-4 w-4" />
+              </Link>
+            </Button>
+          </CardContent>
+        </Card>
+        <Card className="border-violet-500/30 bg-gradient-to-br from-violet-600/10 to-indigo-900/10">
+          <CardHeader>
+            <CardTitle className="text-lg">Advanced · Fine-Tuning LLMs</CardTitle>
+            <CardDescription>
+              6 lessons · LoRA, eval, deployment · Steven Lelham
+            </CardDescription>
+          </CardHeader>
+          <CardContent>
+            <Button asChild>
+              <Link href="/learn/fine-tuning-large-language-models/when-to-fine-tune-vs-prompt">
+                Open course
+                <ArrowRight className="ml-1 h-4 w-4" />
+              </Link>
+            </Button>
+          </CardContent>
+        </Card>
+      </div>
+
+      <h2 className="text-xl font-semibold mb-4">Advanced paths ({advanced.length})</h2>
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 mb-10">
+        {advanced.map((c) => (
+          <Card key={c.id}>
+            <CardHeader>
+              <CardTitle className="text-base">{c.title}</CardTitle>
+              <CardDescription className="line-clamp-2">{c.description}</CardDescription>
+            </CardHeader>
+            <CardContent>
+              <Button asChild size="sm" variant={isCoursePlayable(c.slug) ? "default" : "secondary"}>
+                <Link href={isCoursePlayable(c.slug) ? `/learn/${c.slug}` : `/courses#${c.slug}`}>
+                  {isCoursePlayable(c.slug) ? "Start" : "Coming soon"}
+                </Link>
+              </Button>
+            </CardContent>
+          </Card>
+        ))}
+      </div>
 
       <div className="flex items-center justify-between mb-6">
         <h2 className="text-xl font-semibold">Available learning paths</h2>

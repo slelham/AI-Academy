@@ -35,7 +35,9 @@ How to add courses, lessons, blog posts, and resources. All content lives under 
    - `"demo": "chat" | "image-prompt" | "ml-playground"`
    - `"quiz": { "question", "options", "explanation" }`
 
-5. Visit `/learn/{slug}/{lesson-slug}` to preview.
+5. Add the slug to `PLAYABLE_COURSE_SLUGS` in `src/lib/content.ts`.
+
+6. Visit `/learn/{slug}/{lesson-slug}` to preview.
 
 ## Lesson markdown tips
 

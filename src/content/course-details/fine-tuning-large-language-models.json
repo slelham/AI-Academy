@@ -1,0 +1,140 @@
+{
+  "courseId": "llm-finetuning",
+  "modules": [
+    {
+      "title": "Foundations",
+      "lessons": [
+        {
+          "id": "ft-1",
+          "slug": "when-to-fine-tune-vs-prompt",
+          "title": "When to Fine-Tune vs Prompt",
+          "module": "Foundations",
+          "order": 1,
+          "duration": "16 min",
+          "contentFile": "when-to-fine-tune-vs-prompt.md",
+          "demo": null,
+          "quiz": {
+            "question": "Fine-tuning is usually the best first step when:",
+            "options": [
+              { "id": "a", "text": "You need quick experiments with zero training data" },
+              { "id": "b", "text": "You have hundreds+ quality examples of a repeatable task", "correct": true },
+              { "id": "c", "text": "You want to change model weights for every one-off question" },
+              { "id": "d", "text": "You have no evaluation criteria" }
+            ],
+            "explanation": "Fine-tuning shines when you have enough labeled data for a stable task and prompting plateaus on quality or cost."
+          }
+        },
+        {
+          "id": "ft-2",
+          "slug": "datasets-and-evaluation",
+          "title": "Datasets & Evaluation for LLMs",
+          "module": "Foundations",
+          "order": 2,
+          "duration": "20 min",
+          "contentFile": "datasets-and-evaluation.md",
+          "demo": null,
+          "quiz": {
+            "question": "A held-out test set for fine-tuning should:",
+            "options": [
+              { "id": "a", "text": "Include duplicates of training rows to boost scores" },
+              { "id": "b", "text": "Represent real production inputs and never leak into training", "correct": true },
+              { "id": "c", "text": "Only contain easy examples" },
+              { "id": "d", "text": "Be optional if loss goes down" }
+            ],
+            "explanation": "Evaluation must mirror production and stay separate from training to detect overfitting and regressions."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Techniques",
+      "lessons": [
+        {
+          "id": "ft-3",
+          "slug": "lora-and-peft",
+          "title": "LoRA & Parameter-Efficient Fine-Tuning",
+          "module": "Techniques",
+          "order": 3,
+          "duration": "22 min",
+          "contentFile": "lora-and-peft.md",
+          "demo": "chat",
+          "quiz": {
+            "question": "LoRA primarily works by:",
+            "options": [
+              { "id": "a", "text": "Training all billions of parameters from scratch each run" },
+              { "id": "b", "text": "Injecting small trainable adapter matrices into selected layers", "correct": true },
+              { "id": "c", "text": "Deleting the tokenizer" },
+              { "id": "d", "text": "Only changing the system prompt" }
+            ],
+            "explanation": "LoRA trains low-rank adapters while keeping base weights frozen—far cheaper than full fine-tunes."
+          }
+        },
+        {
+          "id": "ft-4",
+          "slug": "training-loop-and-hyperparameters",
+          "title": "Training Loop & Hyperparameters",
+          "module": "Techniques",
+          "order": 4,
+          "duration": "18 min",
+          "contentFile": "training-loop-and-hyperparameters.md",
+          "demo": "ml-playground",
+          "quiz": {
+            "question": "If your fine-tuned model memorizes training phrases but fails on new inputs, you likely need:",
+            "options": [
+              { "id": "a", "text": "More epochs without regularization" },
+              { "id": "b", "text": "Early stopping, more diverse data, or lower learning rate", "correct": true },
+              { "id": "c", "text": "A larger batch size only" },
+              { "id": "d", "text": "To remove the test set" }
+            ],
+            "explanation": "Memorization signals overfitting—regularize, diversify data, and stop when validation metrics plateau."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Production",
+      "lessons": [
+        {
+          "id": "ft-5",
+          "slug": "deployment-and-guardrails",
+          "title": "Deployment, Monitoring & Guardrails",
+          "module": "Production",
+          "order": 5,
+          "duration": "20 min",
+          "contentFile": "deployment-and-guardrails.md",
+          "demo": null,
+          "quiz": {
+            "question": "Before shipping a fine-tuned model, you should:",
+            "options": [
+              { "id": "a", "text": "Version datasets, weights, and run red-team evals on regressions", "correct": true },
+              { "id": "b", "text": "Skip baseline comparisons to save time" },
+              { "id": "c", "text": "Never log prompts in production" },
+              { "id": "d", "text": "Disable all safety filters for speed" }
+            ],
+            "explanation": "Reproducible versioning plus safety and quality evals are non-negotiable for production LLM deployments."
+          }
+        },
+        {
+          "id": "ft-6",
+          "slug": "capstone-fine-tune-plan",
+          "title": "Capstone: Build Your Fine-Tune Plan",
+          "module": "Production",
+          "order": 6,
+          "duration": "25 min",
+          "contentFile": "capstone-fine-tune-plan.md",
+          "demo": "chat",
+          "quiz": {
+            "question": "A complete fine-tune project plan includes:",
+            "options": [
+              { "id": "a", "text": "Task definition, data spec, metrics, compute budget, and rollback plan", "correct": true },
+              { "id": "b", "text": "Only picking the largest model available" },
+              { "id": "c", "text": "Training until loss is exactly zero" },
+              { "id": "d", "text": "No comparison to a prompting baseline" }
+            ],
+            "explanation": "Treat fine-tuning like an engineering project: scope, measure, budget, and know how to roll back."
+          }
+        }
+      ]
+    }
+  ]
+}
